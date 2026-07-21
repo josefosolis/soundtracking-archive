@@ -1,0 +1,14 @@
+[
+  {
+    "id": "STAC-001",
+    "title": "First Collection",
+    "status": "development",
+    "tracks": []
+  },
+  {
+    "id": "STAC-002",
+    "title": "Second Collection",
+    "status": "development",
+    "tracks": []
+  }
+]
